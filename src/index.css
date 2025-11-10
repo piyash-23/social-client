@@ -46,3 +46,46 @@
   background: #00eba0;
   color: #2f4057;
 }
+
+.righty {
+  background-image: linear-gradient(#2f40579c, #00eba134),
+    url(./assets/cleaning.jpg);
+  background-size: cover;
+  border-radius: 10px;
+}
+
+.image-card {
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.image-card:hover {
+  transform: scale(1.05);
+}
+
+.image-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal img {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+}
